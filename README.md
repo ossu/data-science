@@ -176,9 +176,9 @@ _The Algorithms courses are taught in Java. If students need to learn Java, they
 
 [Intro to Machine Learning](https://www.udacity.com/course/intro-to-machine-learning--ud120)
 
-[Mining Massive Datasets](https://www.edx.org/course/mining-massive-datasets)
+[Mining Massive Datasets](https://learn.microsoft.com/en-us/training/paths/process-mining-process-owner/)
 
-[Process Mining](https://www.coursera.org/learn/process-mining)
+[Process Mining](https://learn.microsoft.com/en-us/training/paths/process-mining-process-owner/)
 
 ### Final project
 
@@ -223,5 +223,5 @@ If you want to suggest a new resource, send a pull request adding such resource 
 
 ## Team
 
-* **Curriculum Maintainer**: [Waciuma Wanjohi](https://github.com/waciumawanjohi)
+* **Curriculum Maintainer**: [Mame Tamba](https://github.com/tmamb-lab)
 * **Contributors**: [contributors](https://github.com/open-source-society/data-science/graphs/contributors)
