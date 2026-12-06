@@ -1,0 +1,47 @@
+1.About
+Personal learning repository and progress tracker combining Microsoft’s Data Science for Beginners curriculum with the Open Source Society University (OSSU) Data Science roadmap.
+
+2. README.md
+📊 Data Science Learning Journey: Microsoft & OSSU
+Welcome to my self-paced Data Science study repository! This repo documents my coursework, code assignments, Jupyter notebooks, and progress across two open-source curricula:
+
+Microsoft Data Science for Beginners – A 10-week, 20-lesson project-based introduction to data science workflows, ethics, statistics, and visualization.
+OSSU Data Science – A comprehensive, undergraduate-level self-taught curriculum covering programming, math, databases, and machine learning.
+🗂️ Repository Structure
+/microsoft-ds-beginners – Lesson notes, quizzes, and practical assignments from Microsoft's 20-lesson curriculum.
+/ossu-curriculum – Coursework, problem sets, and projects organized by OSSU modules.
+/capstone-projects – Independent data analysis and machine learning projects.
+✅ Curriculum Progress
+Phase 1: Foundations (Microsoft Data Science for Beginners)
+
+Introduction & Data Science Ethics
+
+Defining Data & Statistics/Probability
+
+Working with Relational & NoSQL Data
+
+Data Preparation & Visualization
+
+Data Science Lifecycle & Real-World Applications
+Phase 2: Core Theory & Engineering (OSSU Data Science)
+
+Introduction to Computer Science & Python
+
+Data Structures & Algorithms
+
+Databases & Data Warehousing
+
+Single & Multivariable Calculus + Linear Algebra
+
+Probability & Statistical Inference
+
+Machine Learning & Data Mining
+🛠️ Tools & Technologies
+Languages: Python, SQL, R
+Libraries: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+Environment: Jupyter Notebooks, VS Code, Git/GitHub
+3. Recommended Topics (Tags)
+data-science ossu microsoft-learn self-taught
+
+python machine-learning learning-journey
+
