@@ -160,7 +160,7 @@ _The Algorithms courses are taught in Java. If students need to learn Java, they
 
 ### Data Science Tools & Methods
 
-[Tools for Data Science](https://www.coursera.org/learn/open-source-tools-for-data-science)
+[Tools for Data Science](https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/introduction-data-science-process)
 
 [Data Science Methodology](https://www.coursera.org/learn/data-science-methodology)
 
@@ -169,7 +169,7 @@ _The Algorithms courses are taught in Java. If students need to learn Java, they
 ### Machine Learning/Data Mining
 
 [Supervised Machine Learning: Regression and Classification](https://learn.microsoft.com/en-us/training/modules/train-evaluate-regression-models/)
-[Advanced Learning Algorithms](https://www.coursera.org/learn/advanced-learning-algorithms)
+[Advanced Learning Algorithms](https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/brown-toy-box/agility-course)
 
 [Unsupervised Learning, Recommenders, Reinforcement Learning](https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning)
 
